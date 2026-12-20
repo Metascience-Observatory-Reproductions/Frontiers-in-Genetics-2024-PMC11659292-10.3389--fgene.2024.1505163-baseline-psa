@@ -1,0 +1,12 @@
+ECOG Score: perfect split, seed 42 after one 32-bit word, uniform draws 84-124
+Gleason group 6-7 / 8-10: perfect split, seed 42 after one 32-bit word, uniform draws 522-562
+46800 windows tested (2 streams x 6 columns x 3900 start positions)
+ECOG Score: 12 vs 29; chance of a perfect split in one window 2.5e-10; expected by chance over the 7800 windows of this column: 2.0e-06
+Gleason group 6-7 / 8-10: 17 vs 24; chance of a perfect split in one window 1.3e-11; expected by chance over the 7800 windows of this column: 1.0e-07
+
+ECOG: choice([0, 1], p=[p0, 1 - p0]) gives the published column for p0 in (0.2747, 0.2956]
+Gleason group: choice(["6-7", "8-10"], p=[p0, 1 - p0]) gives the published grouping for p0 in (0.4205, 0.4762]
+Gleason Score: a step function of uniform draws 522-562 matches at most 32 of 41 printed scores
+Gleason 6 vs 7 within its group (17 patients, counts [5, 12]): perfect splits at window starts [1811, 2684, 3871]; about 2.5 expected by chance
+Gleason 8 / 9 / 10 within its group (24 patients, counts [3, 19, 2]): perfect splits at window starts none; about 0.1 expected by chance
+Baseline PSA: constants (a, b) on a 0.01 grid over a 19-21, b 14-16 that reproduce all 41 values: [(20.1, 15.0)]

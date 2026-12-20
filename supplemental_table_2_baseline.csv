@@ -1,0 +1,42 @@
+Patient ID,Cohort,Age,ECOG Score,Baseline PSA,Gleason Score,Metastasis Site,HRR_Mutation
+1,A,78,1,16.8,8,Lymph nodes,BRCA2
+2,A,73,1,21,9,Bone,FANCA
+3,A,70,1,7.4,6,Bone; Lymph nodes,ATM
+4,A,75,0,40.5,7,Bone,BRCA2
+5,A,72,1,15.8,6,Bone,CDK12
+6,A,78,1,20.8,7,Bone; Lymph nodes,CDK12
+7,A,81,1,25.9,7,Bone,BRCA2
+8,A,82,1,16.1,9,Bone; Lymph nodes,CHEK2
+9,A,70,1,18.5,9,Lymph nodes,BRCA1
+10,A,66,0,32.8,10,Bone,ATM
+11,A,72,0,4.1,9,Bone,ATM
+12,A,70,0,9.6,8,Bone,CDK12
+13,A,58,1,5.6,9,Bone ;Liver,BRCA2
+14,A,82,0,41.7,9,Bone; Lymph nodes,ABRAXAS1
+15,A,64,1,9.6,7,Lung,BRCA2
+16,A,66,0,18,6,Bone; Lymph nodes,FANCA
+17,A,81,1,11.1,7,Bone; Lymph nodes,CDK12
+18,A,58,1,15.5,7,Bone; Lymph nodes,ATM
+19,A,69,1,9,6,Bone; Lung,ATR
+20,A,65,1,27,7,Bone; Lung ;Lymph nodes,RAD51B
+21,A,81,0,4.5,9,Bone,ABRAXAS1
+22,A,68,1,0.2,10,Bone; Lymph nodes,ATM
+23,B,79,1,11.7,7,Bone; Lymph nodes,CHEK2
+24,B,77,0,8.1,6,Bone; Lung ;Lymph nodes,BRCA2
+25,B,68,1,0,7,Bone; Lymph nodes,CDK12
+26,B,63,1,15.2,9,Bone; Lung ;Lymph nodes,BRCA2
+27,B,63,1,4.8,8,Bone,BRCA2
+28,B,61,1,46,9,Bone; Lung,BRCA2
+29,B,65,1,2.3,7,Bone; Lung ;Lymph nodes,CDK12
+30,B,70,1,10.4,9,Bone;Liver,ATM
+31,B,67,0,14,9,Bone,CDK12
+32,B,69,1,45.4,7,Lymph nodes,ATM
+33,B,67,0,5.9,9,Bone,BRCA2
+34,B,69,1,22.2,9,Lung,CDK12
+35,B,68,1,35.7,9,Bone; Lymph nodes,RAD51C
+36,B,72,1,15.5,7,Bone; Lymph nodes,BRCA1
+37,B,62,0,2.6,9,Bone,CDK12
+38,B,61,1,18.5,9,Bone,BRCA2
+39,B,76,1,43,9,Bone; Lymph nodes,ATM
+40,B,83,0,10.9,9,Bone,PALB2
+41,B,83,1,41.6,9,Bone,BRCA2
