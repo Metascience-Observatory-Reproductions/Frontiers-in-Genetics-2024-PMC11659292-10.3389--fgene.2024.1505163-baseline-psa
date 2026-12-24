@@ -5,7 +5,7 @@
 - All 41 values of the column **Baseline PSA** in "Supplemental Table 2: Patient baseline data" (supplementary file DataSheet1.docx) equal NumPy's legacy generator after `np.random.seed(42)`: |20.1 + 15 z| rounded to 0.1, for 41 consecutive normal draws. Five of the draws are negative, and the table prints them as positive numbers.
 - In the same stream, all 41 values of **ECOG Score** equal `np.random.choice([0, 1], p=[0.29, 0.71])`, and the split of **Gleason Score** into 6–7 vs 8–10 (the grouping Table 1 reports) equals a two-way `choice()` on the 41 uniform draws that come right after the PSA draws. The individual Gleason scores (6, 7, 8, 9, 10) are not reproduced.
 - The paper presents the table as patient data from medical records: "We meticulously collected demographic and baseline characteristics from the hospital's electronic medical records system, such as age at diagnosis, Gleason score, tumor stage, treatment history, imaging results, and PSA levels" (Methods). The article does not mention simulated or generated values.
-- Table 1's ECOG and Gleason-group counts, Fig. 1D's PSA-change bars (40 of 40 within ±1.5%) and the Cohort A PSA50 rate all agree with these supplementary values. Table 1's per-cohort baseline-PSA medians (15.5 and 10.4) do not: the sheet gives 15.95 and 14.0.
+- Table 1's ECOG and Gleason-group counts, 40 of Fig. 1D's 41 PSA-change bars (within ±1.5%) and the Cohort A PSA50 rate all agree with these supplementary values; the remaining bar (about −99%, Cohort B) cannot follow from the sheet, where patient 25's baseline PSA is 0. Table 1's per-cohort baseline-PSA medians (15.5 and 10.4) do not: the sheet gives 15.95 and 14.0.
 
 ## Paper
 
