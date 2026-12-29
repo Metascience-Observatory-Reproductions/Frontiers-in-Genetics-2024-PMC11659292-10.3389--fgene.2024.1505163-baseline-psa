@@ -260,6 +260,7 @@ cover the rest of the reproduction.
 | `compare.csv` | published, generated (exact) and diff per patient, plus the underlying draws |
 | `checks.py` | Table 1, Figure 1B–D, PSA50 and text checks recomputed from the supplementary tables |
 | `make_overlays.py` | measures Fig. 1D's bars in the article PDF, writes `figure_comparison.csv`, `figure_1D_bars.csv` and `overlays/figure_1D_overlay.png` |
+| `fetch_sources.py` | downloads the published PDF that the figure scripts read into `sources/` (public PMC Open Access copy, SHA-256 checked); the scripts call it themselves |
 | `figure_comparison.csv`, `figure_1D_bars.csv` | the Fig. 1D comparison per cohort and per bar |
 | `overlays/figure_1D_overlay.png` | Fig. 1D as published and with the table values drawn on top |
 | `screen/extra_searches.py`, `screen/extra_searches_output.txt` | the search for categorical columns drawn by `choice()`, the probability intervals, the Gleason-score fits and the Baseline PSA constant grid |
@@ -273,7 +274,7 @@ cover the rest of the reproduction.
 pip install -r requirements.txt
 python replay.py
 python checks.py
-python make_overlays.py   # needs sources/10.3389--fgene.2024.1505163.pdf (the article PDF)
+python make_overlays.py   # first downloads what it reads into sources/ (fetch_sources.py)
 cd rngdetect_replay_kit && python replay.py
 ```
 
